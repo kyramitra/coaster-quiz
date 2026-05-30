@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Coaster Quiz</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero" aria-labelledby="app-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Hard mode ride exam</p>
+          <h1 id="app-title">Coaster Quiz</h1>
+          <p class="intro">
+            Take on a tougher coaster challenge with force math, block logic,
+            launches, wheel assemblies, banking, brakes, and inversion design.
+          </p>
+        </div>
+
+        <div class="coaster-scene" aria-hidden="true">
+          <div class="sun"></div>
+          <div class="track track-back"></div>
+          <div class="track track-front"></div>
+          <div class="train">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="quiz-shell" aria-label="Roller coaster quiz">
+        <header class="quiz-topbar">
+          <div>
+            <p id="questionCounter" class="counter">Question 1 of 15</p>
+            <h2 id="questionText">Loading question...</h2>
+          </div>
+          <div class="score-pill" aria-live="polite">
+            <span>Score</span>
+            <strong id="scoreText">0</strong>
+          </div>
+        </header>
+
+        <div class="progress" aria-hidden="true">
+          <div id="progressBar" class="progress-bar"></div>
+        </div>
+
+        <div id="answerGrid" class="answer-grid"></div>
+
+        <section id="feedbackPanel" class="feedback-panel" hidden>
+          <p id="feedbackLabel" class="feedback-label"></p>
+          <p id="feedbackText"></p>
+        </section>
+
+        <footer class="quiz-actions">
+          <button id="restartButton" class="secondary-button" type="button">
+            Restart
+          </button>
+          <button id="nextButton" class="primary-button" type="button" disabled>
+            Next
+          </button>
+        </footer>
+      </section>
+
+      <section id="resultPanel" class="result-panel" aria-live="polite" hidden>
+        <p class="eyebrow">Final result</p>
+        <h2 id="resultTitle"></h2>
+        <p id="resultText"></p>
+        <button id="playAgainButton" class="primary-button" type="button">
+          Ride again
+        </button>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
