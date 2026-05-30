@@ -163,6 +163,106 @@ const questions = [
       { text: "The front row always has magnetic braking active", correct: false }
     ],
     fact: "Train length changes timing: the back can be pulled over crests while the front is already descending."
+  },
+  {
+    question: "What is the main purpose of a transfer track?",
+    answers: [
+      { text: "Move trains between the main circuit and storage or maintenance areas", correct: true },
+      { text: "Add a hidden launch during the ride", correct: false },
+      { text: "Measure rider height before boarding", correct: false },
+      { text: "Force every train to stop halfway through the layout", correct: false }
+    ],
+    fact: "Transfer tracks let operators add, remove, inspect, or store trains without dismantling the main track."
+  },
+  {
+    question: "What does an anti-rollback device protect against on a chain lift?",
+    answers: [
+      { text: "A backward descent if lift power or engagement is lost", correct: true },
+      { text: "A train launching too quickly out of the station", correct: false },
+      { text: "A lap bar opening during normal operation", correct: false },
+      { text: "A block brake releasing too early", correct: false }
+    ],
+    fact: "Anti-rollback systems catch the train on the lift so it cannot roll backward down the hill."
+  },
+  {
+    question: "Why can a heavily loaded train sometimes run faster than an empty train?",
+    answers: [
+      { text: "Its added momentum can make fixed friction and drag losses proportionally smaller", correct: true },
+      { text: "Gravity pulls heavier objects faster in a vacuum-free environment", correct: false },
+      { text: "The wheels become magnetized by rider weight", correct: false },
+      { text: "The lift chain gives loaded trains extra speed automatically", correct: false }
+    ],
+    fact: "Weight changes rolling behavior and energy losses; loaded test runs can behave differently from empty ones."
+  },
+  {
+    question: "What does valleying mean in coaster operations?",
+    answers: [
+      { text: "A train stops in a low point because it lacks enough energy to complete the course", correct: true },
+      { text: "A train reaches its maximum speed at the top of a hill", correct: false },
+      { text: "A train switches from steel track to wooden track", correct: false },
+      { text: "A train finishes the ride with perfect dispatch timing", correct: false }
+    ],
+    fact: "Valleying usually requires a recovery procedure because the train is stranded away from normal brake positions."
+  },
+  {
+    question: "What is roll rate in the context of an inversion?",
+    answers: [
+      { text: "How quickly the train rotates around its forward axis", correct: true },
+      { text: "How much the train slows from wheel friction", correct: false },
+      { text: "How many trains dispatch per hour", correct: false },
+      { text: "How steep the lift hill is before the first drop", correct: false }
+    ],
+    fact: "Roll rate affects how snappy or graceful an inversion feels."
+  },
+  {
+    question: "Why might a final brake run be split into multiple brake zones?",
+    answers: [
+      { text: "To control deceleration, spacing, and stopping redundancy in stages", correct: true },
+      { text: "To count as multiple block sections only on wooden coasters", correct: false },
+      { text: "To make magnetic brakes work at zero speed without friction", correct: false },
+      { text: "To increase the train's speed before the station", correct: false }
+    ],
+    fact: "Multiple zones let the control system manage speed and train spacing more precisely."
+  },
+  {
+    question: "On a poorly banked high-speed turn, what uncomfortable force is riders most likely to notice?",
+    answers: [
+      { text: "Lateral force pushing them sideways", correct: true },
+      { text: "Zero vertical force for the entire turn", correct: false },
+      { text: "A launch force from the side-friction wheels", correct: false },
+      { text: "A rollback force toward the station", correct: false }
+    ],
+    fact: "If banking does not align the force well, riders feel more side-to-side loading."
+  },
+  {
+    question: "What is the job of drive tires in many stations or transfer areas?",
+    answers: [
+      { text: "Move the train slowly and controllably when gravity or a chain is not doing it", correct: true },
+      { text: "Replace all road wheels during high-speed sections", correct: false },
+      { text: "Create airtime on camelback hills", correct: false },
+      { text: "Act as the primary passenger restraint", correct: false }
+    ],
+    fact: "Drive tires are useful for low-speed positioning, dispatch, transfer, and station movement."
+  },
+  {
+    question: "Why can a launch track need precise train-position sensors?",
+    answers: [
+      { text: "The control system must know where the train is before applying launch power", correct: true },
+      { text: "The sensors tell riders which seat has the best airtime", correct: false },
+      { text: "The launch will not work unless every restraint is made of steel", correct: false },
+      { text: "The sensors replace the need for brakes after the launch", correct: false }
+    ],
+    fact: "Launch and brake systems rely on confirmed train position before allowing high-energy actions."
+  },
+  {
+    question: "Why do designers consider jerk, not just acceleration?",
+    answers: [
+      { text: "Jerk is the rate acceleration changes, and abrupt changes can feel harsh", correct: true },
+      { text: "Jerk is the total weight of the train during a launch", correct: false },
+      { text: "Jerk measures how many riders fit in one row", correct: false },
+      { text: "Jerk is the name for magnetic braking at low speed", correct: false }
+    ],
+    fact: "Smooth transitions manage how quickly forces build and release, not only how large those forces become."
   }
 ];
 

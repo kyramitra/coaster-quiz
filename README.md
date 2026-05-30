@@ -4,7 +4,7 @@ A hard-mode browser quiz about roller coaster engineering, ride forces, launches
 
 ## What It Does
 
-- Shows fifteen multiple-choice roller coaster questions.
+- Shows twenty-five multiple-choice roller coaster questions.
 - Shuffles answer order each time a question appears.
 - Tracks score as the player answers.
 - Gives a short fact after each answer.
